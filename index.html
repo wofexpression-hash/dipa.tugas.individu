@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasir Mini Modern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1><span>🛍️</span> Kasir Mini</h1>
+    
+    <div class="card">
+      <div class="form-group">
+        <input type="text" id="namaBarang" placeholder="Nama Barang">
+        <input type="number" id="hargaBarang" placeholder="Harga Barang (Rp)">
+        <button id="tambahBtn" onclick="tambahBarang()">+ Tambah</button>
+      </div>
+
+      <h3>🧾 Daftar Belanja</h3>
+      <ul id="daftarBarang"></ul>
+
+      <div class="total-section">
+        <p><strong>Total:</strong> Rp <span id="totalHarga">0</span></p>
+        <button id="diskonBtn" onclick="hitungDiskon()">Hitung Diskon</button>
+      </div>
+
+      <p id="hasilDiskon" class="diskon"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
